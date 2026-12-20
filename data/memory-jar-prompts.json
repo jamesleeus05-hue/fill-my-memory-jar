@@ -1,0 +1,104 @@
+{
+  "name": "Fill My Memory Jar — Prompt Pack",
+  "version": 1,
+  "description": "60 conversation prompts for filling a shared online memory jar. Unseal goal on the site is 20 notes.",
+  "unsealAt": 20,
+  "categories": [
+    {
+      "id": "new-year",
+      "label": "New Year & Year-End",
+      "prompts": [
+        { "id": "new-year-01", "prompt": "What is one moment from this year you wish you could bottle?" },
+        { "id": "new-year-02", "prompt": "What made you laugh harder than anything else in 2026?" },
+        { "id": "new-year-03", "prompt": "What is something you learned this year that surprised you?" },
+        { "id": "new-year-04", "prompt": "Who made your year brighter, and why?" },
+        { "id": "new-year-05", "prompt": "What is a small win you are proud of?" },
+        { "id": "new-year-06", "prompt": "What is one thing you want to leave behind this year?" },
+        { "id": "new-year-07", "prompt": "What is your favorite memory from a holiday this year?" },
+        { "id": "new-year-08", "prompt": "What turned out better than you expected this year?" },
+        { "id": "new-year-09", "prompt": "What is a tradition you want to keep next year?" },
+        { "id": "new-year-10", "prompt": "What is one wish you have for the new year?" }
+      ]
+    },
+    {
+      "id": "birthday",
+      "label": "Birthday",
+      "prompts": [
+        { "id": "birthday-01", "prompt": "What is your favorite birthday memory of all time?" },
+        { "id": "birthday-02", "prompt": "What is something you genuinely admire about the birthday person?" },
+        { "id": "birthday-03", "prompt": "What is the best gift you ever received that cost no money?" },
+        { "id": "birthday-04", "prompt": "What is one thing you hope the next year brings them?" },
+        { "id": "birthday-05", "prompt": "What is a song that always makes you think of them?" },
+        { "id": "birthday-06", "prompt": "What is the funniest thing they have ever done?" },
+        { "id": "birthday-07", "prompt": "What is a small thing they do that makes life better?" },
+        { "id": "birthday-08", "prompt": "What is a trip or adventure you would love to take together?" },
+        { "id": "birthday-09", "prompt": "What is your favorite thing to do with them on an ordinary day?" },
+        { "id": "birthday-10", "prompt": "What is one wish you have for their future self?" }
+      ]
+    },
+    {
+      "id": "couples",
+      "label": "Couples & Anniversaries",
+      "prompts": [
+        { "id": "couples-01", "prompt": "What was the moment you knew you cared about me?" },
+        { "id": "couples-02", "prompt": "What is your favorite ordinary moment we share?" },
+        { "id": "couples-03", "prompt": "What is something I do that makes you feel loved?" },
+        { "id": "couples-04", "prompt": "What is a place you would love to revisit with me?" },
+        { "id": "couples-05", "prompt": "What is one thing you want us to try together?" },
+        { "id": "couples-06", "prompt": "What is a challenge we got through that made us stronger?" },
+        { "id": "couples-07", "prompt": "What is your favorite meal we have shared?" },
+        { "id": "couples-08", "prompt": "What is something you appreciate about how we communicate?" },
+        { "id": "couples-09", "prompt": "What is a small promise you want to keep for us?" },
+        { "id": "couples-10", "prompt": "What is one dream you have for our future?" }
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "prompts": [
+        { "id": "family-01", "prompt": "What is your favorite family tradition?" },
+        { "id": "family-02", "prompt": "What is the best meal you remember us eating together?" },
+        { "id": "family-03", "prompt": "Who in the family always makes you laugh?" },
+        { "id": "family-04", "prompt": "What is a story from your childhood you want us to remember?" },
+        { "id": "family-05", "prompt": "What is something small you are grateful to your family for?" },
+        { "id": "family-06", "prompt": "What is a family quirk that you secretly love?" },
+        { "id": "family-07", "prompt": "What is a holiday memory that still makes you smile?" },
+        { "id": "family-08", "prompt": "What would you like us to do more often as a family?" },
+        { "id": "family-09", "prompt": "What is a piece of wisdom you want to pass on?" },
+        { "id": "family-10", "prompt": "What is one thing you hope never changes about our family?" }
+      ]
+    },
+    {
+      "id": "friendship",
+      "label": "Friendship",
+      "prompts": [
+        { "id": "friendship-01", "prompt": "What is your favorite memory of us together?" },
+        { "id": "friendship-02", "prompt": "What is something I did that made you feel supported?" },
+        { "id": "friendship-03", "prompt": "What is a quality you appreciate in a good friend?" },
+        { "id": "friendship-04", "prompt": "What is our funniest inside joke or shared moment?" },
+        { "id": "friendship-05", "prompt": "What is an adventure you want us to plan someday?" },
+        { "id": "friendship-06", "prompt": "What is something we disagree on that makes our friendship more interesting?" },
+        { "id": "friendship-07", "prompt": "What is a time I helped you that you still remember?" },
+        { "id": "friendship-08", "prompt": "What is a small thing I can do to be a better friend?" },
+        { "id": "friendship-09", "prompt": "What is your favorite year of our friendship so far?" },
+        { "id": "friendship-10", "prompt": "What is one wish you have for me this year?" }
+      ]
+    },
+    {
+      "id": "gratitude",
+      "label": "Gratitude & Everyday",
+      "prompts": [
+        { "id": "gratitude-01", "prompt": "What is something small today that made you happy?" },
+        { "id": "gratitude-02", "prompt": "What is a comfort you would miss if it disappeared?" },
+        { "id": "gratitude-03", "prompt": "Who is someone you want to thank this week, and why?" },
+        { "id": "gratitude-04", "prompt": "What is a place where you always feel calm?" },
+        { "id": "gratitude-05", "prompt": "What is a meal you are looking forward to?" },
+        { "id": "gratitude-06", "prompt": "What is something your past self did that you are grateful for now?" },
+        { "id": "gratitude-07", "prompt": "What is a kind thing someone did for you recently?" },
+        { "id": "gratitude-08", "prompt": "What is something your body helps you do that you appreciate?" },
+        { "id": "gratitude-09", "prompt": "What is a sound you love hearing?" },
+        { "id": "gratitude-10", "prompt": "What is one simple thing that made this week better?" }
+      ]
+    }
+  ]
+}
